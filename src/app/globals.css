@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+:root {
+  --background: #f9f9f9;
+  --foreground: #1a1c1c;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', sans-serif;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-outlined.fill {
+  font-variation-settings: 'FILL' 1;
+}
+
+/* Brutalist component classes */
+@layer components {
+  .brutal-border {
+    @apply border-2 border-primary rounded-lg;
+  }
+
+  .brutal-border-thick {
+    @apply border-[3px] border-primary rounded-lg;
+  }
+
+  .brutal-shadow {
+    @apply shadow-brutal;
+  }
+
+  .brutal-card {
+    @apply bg-surface-container-lowest border-2 border-primary rounded-lg shadow-brutal transition-all duration-200;
+  }
+
+  .brutal-card-hover {
+    @apply hover:-translate-y-0.5 hover:-translate-x-0.5 hover:shadow-brutal-hover;
+  }
+
+  .doodle-button {
+    @apply border-2 border-primary rounded-lg bg-surface-container-lowest text-primary font-heading font-bold transition-all duration-200 shadow-brutal-sm;
+  }
+
+  .doodle-button:hover {
+    @apply bg-secondary text-on-secondary -translate-y-0.5 -translate-x-0.5 shadow-brutal;
+  }
+
+  .doodle-button:active {
+    @apply translate-y-0.5 translate-x-0.5 shadow-none;
+  }
+
+  .doodle-button-red:hover {
+    @apply bg-error text-on-error;
+  }
+
+  .doodle-border {
+    @apply border-2 border-primary rounded-lg shadow-brutal transition-all duration-200;
+  }
+
+  .doodle-border:focus-within {
+    @apply border-[3px] shadow-brutal-lg -translate-y-0.5 -translate-x-0.5;
+  }
+
+  .doodle-input {
+    @apply border-none outline-none bg-transparent w-full;
+  }
+
+  .doodle-input:focus {
+    @apply outline-none shadow-none;
+  }
+
+  .pill-tag {
+    @apply px-2 py-1 text-xs font-semibold font-body border border-primary rounded-full;
+  }
+
+  .dashed-divider {
+    @apply border-t-2 border-dashed border-outline my-lg;
+  }
+}
+
+/* Utility animations */
+.hover-wiggle:hover {
+  animation: wiggle 0.3s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite alternate;
+}
+
+.animate-bounce-gentle {
+  animation: bounce-gentle 2s ease-in-out infinite;
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s ease-in-out infinite;
+}
+
+.hover-jiggle:hover {
+  animation: jiggle 0.3s ease-in-out;
+}
+
+.hand-drawn-underline {
+  position: relative;
+  text-decoration: none !important;
+}
+
+.hand-drawn-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: currentColor;
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.hand-drawn-underline:hover::after {
+  width: 100%;
+}
+
+.sketch-button-hover:hover {
+  box-shadow: 8px 8px 0px 0px black;
+  transform: translate(-2px, -2px);
+}
+
+.custom-cursor {
+  caret-color: #000;
+}
