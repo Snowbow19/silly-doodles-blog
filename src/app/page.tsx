@@ -61,7 +61,7 @@ export default function StartPage() {
             </div>
           </Link>
 
-          <Link href="/blog" className="group relative bg-surface-container-lowest brutal-border brutal-shadow p-lg flex flex-col items-center justify-center text-center transition-all duration-300 brutal-card-hover overflow-hidden h-80 md:-translate-y-6 hover-wiggle">
+          <Link href="/about" className="group relative bg-surface-container-lowest brutal-border brutal-shadow p-lg flex flex-col items-center justify-center text-center transition-all duration-300 brutal-card-hover overflow-hidden h-80 md:-translate-y-6 hover-wiggle">
             <div className="absolute bottom-0 left-0 w-24 h-24 bg-yellow-400 opacity-20 rounded-tr-full -z-10 transition-transform group-hover:scale-150"></div>
             <div className="w-32 h-32 mb-6 transform group-hover:scale-110 transition-transform duration-300 relative z-10 animate-float">
               <svg viewBox="0 0 100 100" className="w-full h-full">
