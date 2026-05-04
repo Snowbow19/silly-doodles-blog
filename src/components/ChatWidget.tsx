@@ -8,14 +8,14 @@ interface Message {
 }
 
 const botReplies = [
-  "That's a great doodle idea! Try sketching it with a thick marker first.",
+  "That's a great idea! Try drawing it with a thick marker first.",
   "Hmm, have you tried turning it upside down? Sometimes that helps!",
   "Bold choice! I'd add more squiggly lines though.",
   "That reminds me of a potato I once drew. Beautiful piece.",
-  "Pro tip: the messier the sketch, the deeper the meaning.",
+  "Pro tip: the messier the drawing, the deeper the meaning.",
   "I asked my circuits and they said... yes. Definitely yes.",
   "Fun fact: every great artist started with stick figures.",
-  "That's the kind of chaos we love here at Silly Doodles!",
+  "That's the kind of chaos we love here!",
   "Have you tried drawing it with your non-dominant hand? Pure art.",
   "I love the energy! But maybe add a smiley face?",
 ];
@@ -32,13 +32,13 @@ interface ChatWidgetProps {
 }
 
 export default function ChatWidget({
-  title = 'Doodle Assistant',
+  title = 'Assistant',
   placeholder = 'Ask me anything...',
   className = '',
   height = 'h-40',
 }: ChatWidgetProps) {
   const [messages, setMessages] = useState<Message[]>([
-    { id: 0, text: "Hello! How can I help you doodle today?", sender: 'bot' },
+    { id: 0, text: "Hello! How can I help you today?", sender: 'bot' },
   ]);
   const [input, setInput] = useState('');
   const [isTyping, setIsTyping] = useState(false);

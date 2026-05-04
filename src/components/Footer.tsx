@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
     <footer className="bg-white text-black font-heading text-sm italic w-full border-t-2 border-black mt-auto py-8 px-6 flex flex-col md:flex-row justify-between items-center gap-4">
-      <div>&copy; 2024 Silly Doodles. Drawn with love.</div>
+      <div>&copy; 2024 Snowbow. Made with love.</div>
       <nav className="flex gap-4">
         <a
           href="#"

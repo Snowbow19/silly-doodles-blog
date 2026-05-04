@@ -14,7 +14,7 @@ export default function BrutalButton({
   onClick,
 }: BrutalButtonProps) {
   const baseClasses =
-    "doodle-button inline-flex items-center justify-center gap-2 font-heading font-bold transition-all duration-200";
+    "brutal-button inline-flex items-center justify-center gap-2 font-heading font-bold transition-all duration-200";
 
   const variantClasses = {
     primary: "hover:bg-secondary hover:text-on-secondary",

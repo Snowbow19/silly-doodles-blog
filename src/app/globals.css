@@ -46,35 +46,35 @@ body {
     @apply hover:-translate-y-0.5 hover:-translate-x-0.5 hover:shadow-brutal-hover;
   }
 
-  .doodle-button {
+  .brutal-button {
     @apply border-2 border-primary rounded-lg bg-surface-container-lowest text-primary font-heading font-bold transition-all duration-200 shadow-brutal-sm;
   }
 
-  .doodle-button:hover {
+  .brutal-button:hover {
     @apply bg-secondary text-on-secondary -translate-y-0.5 -translate-x-0.5 shadow-brutal;
   }
 
-  .doodle-button:active {
+  .brutal-button:active {
     @apply translate-y-0.5 translate-x-0.5 shadow-none;
   }
 
-  .doodle-button-red:hover {
+  .brutal-button-red:hover {
     @apply bg-error text-on-error;
   }
 
-  .doodle-border {
+  .brutal-input-border {
     @apply border-2 border-primary rounded-lg shadow-brutal transition-all duration-200;
   }
 
-  .doodle-border:focus-within {
+  .brutal-input-border:focus-within {
     @apply border-[3px] shadow-brutal-lg -translate-y-0.5 -translate-x-0.5;
   }
 
-  .doodle-input {
+  .brutal-input {
     @apply border-none outline-none bg-transparent w-full;
   }
 
-  .doodle-input:focus {
+  .brutal-input:focus {
     @apply outline-none shadow-none;
   }
 
@@ -129,10 +129,7 @@ body {
   width: 100%;
 }
 
-.sketch-button-hover:hover {
-  box-shadow: 8px 8px 0px 0px black;
-  transform: translate(-2px, -2px);
-}
+
 
 .custom-cursor {
   caret-color: #000;

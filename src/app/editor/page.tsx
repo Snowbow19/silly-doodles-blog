@@ -97,14 +97,14 @@ export default function EditorPage() {
               <div className="flex gap-sm items-center flex-wrap">
                 <span className="material-symbols-outlined text-outline">label</span>
                 <div className="px-sm py-xs border border-primary rounded-full font-body text-xs font-semibold hover:bg-surface-container-highest cursor-pointer transition-colors">Design</div>
-                <div className="px-sm py-xs border border-primary rounded-full font-body text-xs font-semibold hover:bg-surface-container-highest cursor-pointer transition-colors">Sketchbook</div>
+
                 <button className="px-sm py-xs border border-dashed border-outline rounded-full font-body text-xs font-semibold text-outline hover:text-primary hover:border-primary transition-colors flex items-center gap-xs">
                   <span className="material-symbols-outlined text-[14px]">add</span> Add Tag
                 </button>
               </div>
 
               {/* Content area */}
-              <div className="doodle-border bg-surface-container-lowest p-lg min-h-[400px] relative flex flex-col">
+              <div className="brutal-input-border bg-surface-container-lowest p-lg min-h-[400px] relative flex flex-col">
                 <svg className="absolute -top-4 -right-4 w-12 h-12 rotate-12 mix-blend-multiply" viewBox="0 0 50 50">
                   <path d="M 25 5 L 28 18 L 42 15 L 30 25 L 35 40 L 25 30 L 15 40 L 20 25 L 8 15 L 22 18 Z" fill="none" stroke="black" strokeWidth="2.5" strokeLinejoin="round" />
                 </svg>
@@ -125,7 +125,7 @@ export default function EditorPage() {
                     <button className="p-xs hover:bg-surface-variant rounded-md transition-colors" title="Quote"><span className="material-symbols-outlined">format_quote</span></button>
                   </div>
                   <button
-                    className={`doodle-button flex items-center gap-xs px-md py-xs font-bold text-sm ${polishing ? 'animate-pulse-subtle' : ''}`}
+                    className={`brutal-button flex items-center gap-xs px-md py-xs font-bold text-sm ${polishing ? 'animate-pulse-subtle' : ''}`}
                     onClick={handleAIPolish}
                     disabled={polishing}
                   >
@@ -146,7 +146,7 @@ export default function EditorPage() {
                 <circle cx="24" cy="20" r="2" fill="black" />
                 <line x1="14" y1="27" x2="26" y2="27" stroke="black" strokeWidth="1.5" />
               </svg>
-              <h3 className="font-heading text-xl font-semibold text-primary">Doodle Assistant</h3>
+              <h3 className="font-heading text-xl font-semibold text-primary">Writing Assistant</h3>
             </div>
 
             <div className="flex-1 space-y-md mb-lg">
@@ -166,8 +166,8 @@ export default function EditorPage() {
             </div>
 
             <div className="border-t-4 border-solid border-black space-y-md pt-md">
-              <button className="doodle-button w-full py-sm font-heading text-base font-semibold rounded-full" onClick={handleSaveDraft}>Save Draft</button>
-              <button className="doodle-button w-full py-sm font-heading text-base font-semibold bg-secondary text-on-secondary hover:bg-primary hover:text-on-primary rounded-full" onClick={handlePublish}>Publish Now</button>
+              <button className="brutal-button w-full py-sm font-heading text-base font-semibold rounded-full" onClick={handleSaveDraft}>Save Draft</button>
+              <button className="brutal-button w-full py-sm font-heading text-base font-semibold bg-secondary text-on-secondary hover:bg-primary hover:text-on-primary rounded-full" onClick={handlePublish}>Publish Now</button>
             </div>
           </div>
         </div>

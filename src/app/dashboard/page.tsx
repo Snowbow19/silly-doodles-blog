@@ -13,7 +13,7 @@ const navLinks = [
 const stats = [
   { label: 'Total Views', value: '14,289', change: '+12.5%', up: true },
   { label: 'Engagement', value: '3,492', change: '+8.2%', up: true },
-  { label: 'New Doodles', value: '24', change: '-2.1%', up: false },
+  { label: 'New Posts', value: '24', change: '-2.1%', up: false },
 ];
 
 const calDays = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
@@ -34,7 +34,7 @@ export default function DashboardPage() {
             <circle cx="26" cy="17" r="2" fill="black" />
             <path d="M 13 25 Q 20 32 27 25" fill="none" stroke="black" strokeWidth="2" />
           </svg>
-          <span className="text-lg font-black">Doodle Hub</span>
+          <span className="text-lg font-black">Blog Hub</span>
         </Link>
         <nav className="flex-1 space-y-2">
           {navLinks.map((link) => (
@@ -49,7 +49,7 @@ export default function DashboardPage() {
           ))}
         </nav>
         <div className="border-t-2 border-dashed border-outline pt-4">
-          <Link href="/editor" className="doodle-button w-full py-3 font-heading text-base flex items-center justify-center gap-2 rounded-full">
+          <Link href="/editor" className="brutal-button w-full py-3 font-heading text-base flex items-center justify-center gap-2 rounded-full">
             <span className="material-symbols-outlined">draw</span>Start Drawing
           </Link>
         </div>
@@ -58,9 +58,9 @@ export default function DashboardPage() {
       {/* Main */}
       <main className="flex-1 flex flex-col min-h-screen overflow-hidden">
         <header className="bg-white border-b-4 border-black shadow-brutal flex justify-between items-center px-6 py-4">
-          <h1 className="font-heading text-2xl font-black tracking-tight uppercase">Silly Doodles</h1>
+          <h1 className="font-heading text-2xl font-black tracking-tight uppercase">Snowbow</h1>
           <div className="flex items-center gap-4">
-            <Link href="/" className="doodle-border bg-surface-container-lowest px-3 py-1.5 flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors">
+            <Link href="/" className="brutal-input-border bg-surface-container-lowest px-3 py-1.5 flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors">
               <span className="material-symbols-outlined text-sm">home</span>
               Home
             </Link>
@@ -130,7 +130,7 @@ export default function DashboardPage() {
               >
                 <span className="material-symbols-outlined text-lg">close</span>
               </button>
-              <ChatWidget title="Doodle Assistant" placeholder="Ask me..." height="h-32" />
+              <ChatWidget title="Blog Assistant" placeholder="Ask me..." height="h-32" />
             </div>
           ) : (
             <button

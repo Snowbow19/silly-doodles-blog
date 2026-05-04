@@ -31,16 +31,16 @@ export default function BlogPage() {
       <div className="flex-1 flex flex-col md:flex-row max-w-container-max mx-auto w-full px-4 md:px-gutter py-lg gap-gutter">
         <main className="flex-1 flex flex-col gap-lg">
           <div className="mb-md">
-            <h1 className="font-heading text-3xl md:text-4xl font-bold text-primary tracking-tight">Doodle Thoughts</h1>
-            <p className="font-body text-base text-on-surface-variant mt-sm">Ramblings, sketches, and occasional coherent ideas.</p>
+            <h1 className="font-heading text-3xl md:text-4xl font-bold text-primary tracking-tight">My Thoughts</h1>
+            <p className="font-body text-base text-on-surface-variant mt-sm">Ramblings, ideas, and occasional coherent thoughts.</p>
           </div>
 
           {/* Search & Filter */}
           <div className="flex flex-col sm:flex-row gap-3 items-start sm:items-center">
-            <div className="doodle-border bg-surface-container-lowest px-3 py-2 flex items-center gap-2 flex-1 w-full sm:w-auto">
+            <div className="brutal-input-border bg-surface-container-lowest px-3 py-2 flex items-center gap-2 flex-1 w-full sm:w-auto">
               <span className="material-symbols-outlined text-outline text-sm">search</span>
               <input
-                className="doodle-input font-body text-sm"
+                className="brutal-input font-body text-sm"
                 placeholder="Search posts..."
                 type="text"
                 value={search}
@@ -86,7 +86,7 @@ export default function BlogPage() {
                   <div className="flex gap-sm mb-sm">{featured.tags.map((tag) => (<PillTag key={tag}>{tag}</PillTag>))}</div>
                   <h2 className="font-heading text-2xl font-semibold text-primary mb-sm group-hover:text-secondary transition-colors">{featured.title}</h2>
                   <p className="font-body text-base text-on-surface-variant mb-md">{featured.excerpt}</p>
-                  <span className="inline-flex items-center gap-1 font-heading text-xl text-secondary brutal-border px-4 py-2 rounded-lg group-hover:bg-secondary group-hover:text-white transition-colors w-max sketch-button-hover">
+                  <span className="inline-flex items-center gap-1 font-heading text-xl text-secondary brutal-border px-4 py-2 rounded-lg group-hover:bg-secondary group-hover:text-white transition-colors w-max">
                     Read More <span className="material-symbols-outlined text-xl">arrow_forward</span>
                   </span>
                 </div>
@@ -114,7 +114,7 @@ export default function BlogPage() {
 
         <aside className="w-full md:w-80 shrink-0 flex flex-col gap-lg">
           <div className="bg-surface-container-low brutal-border rounded-lg p-md brutal-shadow">
-            <ChatWidget title="Doodle-GPT" placeholder="Ask me anything about the blog..." height="h-32" />
+            <ChatWidget title="Blog Assistant" placeholder="Ask me anything about the blog..." height="h-32" />
           </div>
 
           <div className="bg-surface-container-lowest brutal-border rounded-lg p-md brutal-shadow">
@@ -125,7 +125,7 @@ export default function BlogPage() {
               </svg>
               <div>
                 <h3 className="font-heading text-lg font-semibold text-primary">About Me</h3>
-                <p className="font-body text-xs text-on-surface-variant">Doodler, thinker, coffee enthusiast</p>
+                <p className="font-body text-xs text-on-surface-variant">Writer, thinker, coffee enthusiast</p>
               </div>
             </div>
             <Link href="/about" className="font-body text-sm text-secondary hover:underline">Learn more</Link>

@@ -5,7 +5,7 @@ export default function StartPage() {
   return (
     <div className="bg-background text-on-background min-h-screen flex flex-col font-heading relative overflow-x-hidden">
       <main className="flex-grow flex flex-col items-center justify-center p-gutter relative z-10">
-        {/* Background Decorative Doodles */}
+        {/* Background Decorative Elements */}
         <div className="absolute top-10 left-10 w-32 h-32 opacity-20 pointer-events-none hidden md:block">
           <svg viewBox="0 0 100 100" className="w-full h-full">
             <circle cx="50" cy="40" r="25" fill="none" stroke="black" strokeWidth="3"/>
@@ -33,11 +33,11 @@ export default function StartPage() {
             </svg>
           </div>
           <h1 className="font-heading text-5xl md:text-6xl font-bold text-primary mb-sm relative inline-block tracking-tight">
-            Welcome to My Doodle Hub
+            Welcome to My Blog
             <span className="absolute -bottom-2 left-0 w-full h-3 bg-yellow-400 transform -skew-x-12 opacity-60"></span>
           </h1>
           <p className="font-body text-lg text-on-surface-variant max-w-2xl mx-auto mt-4">
-            Where messy thoughts and rough sketches find a home. Pick a path below to explore the ink.
+            Where messy thoughts and rough ideas find a home. Pick a path below to explore.
           </p>
         </header>
 

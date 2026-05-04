@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Silly Doodles",
-  description: "A personal blog where messy thoughts and rough sketches find a home.",
+  title: "Snowbow",
+  description: "A personal blog where messy thoughts and rough ideas find a home.",
 };
 
 export default function RootLayout({

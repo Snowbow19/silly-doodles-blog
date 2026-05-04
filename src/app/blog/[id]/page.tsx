@@ -60,7 +60,7 @@ export default function BlogPostPage({ params }: { params: { id: string } }) {
         <hr className="dashed-divider" />
 
         <section>
-          <h2 className="font-heading text-2xl font-semibold text-primary mb-6">More Doodles</h2>
+          <h2 className="font-heading text-2xl font-semibold text-primary mb-6">More Posts</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {otherPosts.map((p) => (
               <Link

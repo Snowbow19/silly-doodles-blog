@@ -16,7 +16,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'Sometimes the best ideas start as incomprehensible messes.',
     content: `There's something magical about that first mark on a blank page. It doesn't matter if it's a circle, a squiggle, or a full-blown masterpiece — the act of starting is the hardest part.
 
-I've filled hundreds of sketchbooks over the years, and the ones I treasure most aren't the polished pieces. They're the messy ones with coffee stains, crossed-out ideas, and little doodles in the margins that accidentally became my best work.
+I've filled hundreds of notebooks over the years, and the ones I treasure most aren't the polished pieces. They're the messy ones with coffee stains, crossed-out ideas, and little drawings in the margins that accidentally became my best work.
 
 Here's what I've learned about the "perfect" scribble:
 
@@ -24,10 +24,10 @@ It's never planned. The moment you try to draw something perfect, you've already
 
 It has character. A wobbly line has more personality than a ruler-straight one. Embrace the imperfection — that's where the magic lives.
 
-It tells a story. Even the most abstract doodle captures a moment: boredom in a meeting, excitement about an idea, or just the simple joy of watching ink spread on paper.
+It tells a story. Even the most abstract drawing captures a moment: boredom in a meeting, excitement about an idea, or just the simple joy of watching ink spread on paper.
 
 So next time you pick up a pen, don't aim for perfection. Aim for honest. The rest will follow.`,
-    tags: ['#sketches', '#ideas'],
+    tags: ['#ideas'],
     date: 'Sep 15, 2024',
     readTime: '4 min read',
     featured: true,
@@ -40,8 +40,8 @@ So next time you pick up a pen, don't aim for perfection. Aim for honest. The re
 
 Here's my unglamorous creative process:
 
-7:00 AM — Make coffee. This is the most important step. No coffee, no doodles.
-7:15 AM — Sit at desk. Open sketchbook. Stare at blank page. Sip coffee.
+7:00 AM — Make coffee. This is the most important step. No coffee, no creativity.
+7:15 AM — Sit at desk. Open notebook. Stare at blank page. Sip coffee.
 7:20 AM — Check phone "for inspiration." Spend 20 minutes looking at other artists' work and feeling inadequate.
 7:40 AM — Panic. The page is still blank.
 7:45 AM — Draw a random squiggle just to break the ice.
@@ -71,7 +71,7 @@ So I started a side project: deliberately bad drawings. Stick figures with wonky
 - The best ideas come from play, not pressure
 - Nobody cares if your cat looks like a potato
 
-I still draw "seriously" sometimes. But my sketchbook is a judgment-free zone, and that freedom is what keeps me coming back.
+I still draw "seriously" sometimes. But my notebook is a judgment-free zone, and that freedom is what keeps me coming back.
 
 So go ahead. Draw badly. I dare you.`,
     tags: ['#rants', '#process'],
@@ -91,7 +91,7 @@ Pens:
 - Pilot G2 0.7mm — The pen I steal from offices. Cheap, reliable.
 
 Notebooks:
-- Moleskine Large Sketchbook — The classic. Thick paper that handles ink well.
+- Moleskine Large Notebook — The classic. Thick paper that handles ink well.
 - Leuchtturm1917 Dotted — For organized doodling. The dots give structure.
 
 Extras:
@@ -121,7 +121,7 @@ None of these are actually "blocks." They're just feelings. And feelings, unlike
 Here's what actually works for me:
 
 1. Lower the stakes. Tell yourself you're just warming up. Nothing you make right now "counts."
-2. Set a timer. Five minutes. Just doodle whatever. When the timer goes off, you can stop. (You usually won't.)
+2. Set a timer. Five minutes. Just draw whatever. When the timer goes off, you can stop. (You usually won't.)
 3. Copy something. Not to publish — just to get your hand moving.
 4. Take a walk. Seriously. Fresh air and movement do more for creativity than staring at a blank page.
 

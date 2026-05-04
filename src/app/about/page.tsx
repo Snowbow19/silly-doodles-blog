@@ -18,7 +18,7 @@ export default function AboutPage() {
             </svg>
           </div>
           <h1 className="font-heading text-4xl md:text-5xl font-bold text-primary tracking-tight mb-4">
-            Hey, I&apos;m the Doodler!
+            Hey, I&apos;m the Writer!
           </h1>
           <p className="font-body text-lg text-on-surface-variant">
             Welcome to my little corner of the internet where messy ideas become slightly-less-messy art.
@@ -26,9 +26,9 @@ export default function AboutPage() {
         </div>
 
         <section className="brutal-card p-8 mb-8">
-          <h2 className="font-heading text-2xl font-semibold text-primary mb-4">What is Silly Doodles?</h2>
+          <h2 className="font-heading text-2xl font-semibold text-primary mb-4">What is Snowbow?</h2>
           <p className="font-body text-base text-on-surface leading-relaxed mb-4">
-            Silly Doodles is a personal blog and creative journal. Here I share sketches, thoughts about
+            Snowbow is a personal blog and creative journal. Here I share drawings, thoughts about
             the creative process, tool reviews, and the occasional rant about why perfectionism is overrated.
           </p>
           <p className="font-body text-base text-on-surface leading-relaxed">
@@ -50,7 +50,7 @@ export default function AboutPage() {
             </li>
             <li className="flex items-start gap-3">
               <span className="material-symbols-outlined text-secondary mt-0.5">auto_stories</span>
-              I believe sketchbooks are the most honest form of autobiography
+              I believe notebooks are the most honest form of autobiography
             </li>
             <li className="flex items-start gap-3">
               <span className="material-symbols-outlined text-secondary mt-0.5">palette</span>
@@ -66,7 +66,7 @@ export default function AboutPage() {
           </p>
           <Link
             href="/dashboard"
-            className="doodle-button inline-flex items-center gap-2 px-6 py-3 font-heading text-base"
+            className="brutal-button inline-flex items-center gap-2 px-6 py-3 font-heading text-base"
           >
             <span className="material-symbols-outlined">draw</span>
             Work with Me
